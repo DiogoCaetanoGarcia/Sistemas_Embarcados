@@ -1,5 +1,7 @@
 # Sistemas Operacionais Embarcados - Plano de Ensino
 
+![Calendário](https://github.com/DiogoCaetanoGarcia/Sistemas_Embarcados/blob/master/Calendario.jpg)
+
 - Código: FGA0309
 - Créditos: 6
 - Turma: A
@@ -25,8 +27,6 @@ A avaliação na disciplina é dividida da seguinte forma:
 - Projeto da disciplina, valendo 25% da nota final;
 - 5 pontos de controle do projeto da disciplina, cada um valendo 5% da nota final;
 - Respostas dos questionários das aulas no Moodle, valendo 10% da nota final.
-
-![Calendário](https://github.com/DiogoCaetanoGarcia/Sistemas_Embarcados/blob/master/Calendario.jpg)
 
 ### Projeto
 
